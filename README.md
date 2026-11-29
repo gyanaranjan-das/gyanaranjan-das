@@ -57,7 +57,7 @@ I enjoy working across the stack, from designing intuitive interfaces to develop
 
 ## 🚀 Featured Projects
 
-### 1. TAVRYQO — AI-Driven Project Management Platform
+### 1. Kaventra — AI-Driven Project Management Platform
 `Next.js` `Node.js` `Express.js` `PostgreSQL` `Prisma` `TypeScript`
 
 Developing a multi-tenant SaaS platform featuring organization workspaces, client portals, and centralized platform administration.
